@@ -1,0 +1,100 @@
+{
+  "415624936": {
+    "username": "MercuriusWeb3",
+    "policies": [
+      {
+        "id": "1038407d",
+        "title": "Малсына",
+        "reg_date": "2025-07-07",
+        "duration_days": 4,
+        "franchise_days": 5,
+        "comment": "",
+        "notif_days": [
+          7,
+          3
+        ],
+        "notif_sent": []
+      },
+      {
+        "id": "4d9d1d6d",
+        "title": "Мавффффына",
+        "reg_date": "2025-07-07",
+        "duration_days": 30,
+        "franchise_days": 15,
+        "comment": "Такой вот коммент",
+        "notif_days": [
+          5
+        ],
+        "notif_sent": []
+      },
+      {
+        "id": "e78e4506",
+        "title": "Жопа",
+        "reg_date": "2025-03-14",
+        "duration_days": 4,
+        "franchise_days": 0,
+        "comment": "",
+        "notif_days": [
+          7,
+          3
+        ],
+        "notif_sent": []
+      },
+      {
+        "id": "1284064a",
+        "title": "Нотифка",
+        "reg_date": "2025-06-29",
+        "duration_days": 31,
+        "franchise_days": 0,
+        "comment": "Пупупуп",
+        "notif_days": [
+          7,
+          3
+        ],
+        "notif_sent": [
+          "3"
+        ]
+      }
+    ]
+  },
+  "764728451": {
+    "username": "HoustonHS",
+    "policies": [
+      {
+        "id": "bde4b60a",
+        "title": "ОСАГО",
+        "reg_date": "2025-07-08",
+        "duration_days": 365,
+        "franchise_days": 0,
+        "comment": "",
+        "notif_days": [
+          7,
+          3
+        ],
+        "notif_sent": []
+      }
+    ]
+  },
+  "6962797340": {
+    "username": "Notarious11",
+    "policies": [
+      {
+        "id": "73b1b317",
+        "title": "Каско",
+        "reg_date": "2026-01-21",
+        "duration_days": 40,
+        "franchise_days": 0,
+        "comment": "",
+        "notif_days": [
+          7,
+          3
+        ],
+        "notif_sent": [],
+        "end_date": "2026-03-02"
+      }
+    ],
+    "settings": {
+      "muted_promos": false
+    }
+  }
+}
